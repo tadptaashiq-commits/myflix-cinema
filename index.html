@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="manifest" href="manifest.json">
+<meta charset="UTF-8">
+<title>MyFlix by Ashu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1><span>MyFlix</span> by Ashu</h1>
+</header>
+
+<!-- HERO -->
+<section class="hero"
+style="
+background:
+linear-gradient(to top, rgba(0,0,0,0.85), rgba(0,0,0,0.2)),
+url('movie1.jpg') center/cover no-repeat;
+">
+
+  <div class="hero-content">
+    <h2>Movie One</h2>
+    <p>
+      Featured movie of MyFlix.  
+      Watch instantly with premium player experience.
+    </p>
+
+    <div class="buttons">
+      <button class="btn play"
+      onclick="location.href='detail.html?title=Movie%20One&desc=Featured%20movie%20of%20MyFlix&poster=movie1.jpg&video=https://t.me/c/3668811090/3'">
+        ▶ Play
+      </button>
+
+      <button class="btn info"
+      onclick="location.href='detail.html?title=Movie%20One&desc=Featured%20movie%20of%20MyFlix&poster=movie1.jpg&video=https://t.me/c/3668811090/3'">
+        ℹ More Info
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- TRENDING -->
+<section class="section">
+  <h3>Trending on MyFlix</h3>
+  <div class="row">
+
+    <div class="card" onclick="location.href='detail.html?title=Movie%20One&desc=Action%20movie&poster=movie1.jpg&video=https://t.me/c/3668811090/3'">
+      <img src="movie1.jpg">
+    </div>
+
+    <div class="card" onclick="location.href='detail.html?title=Movie%20Two&desc=Drama%20movie&poster=movie2.jpg&video=https://t.me/c/3668811090/5'">
+      <img src="movie2.jpg">
+    </div>
+
+    <div class="card" onclick="location.href='detail.html?title=Movie%20Three&desc=Romantic%20movie&poster=movie3.jpg&video=https://t.me/c/3668811090/6'">
+      <img src="movie3.jpg">
+    </div>
+
+    <div class="card" onclick="location.href='detail.html?title=Movie%20Four&desc=Thriller%20movie&poster=movie4.jpg&video=https://t.me/c/3668811090/7'">
+      <img src="movie4.jpg">
+    </div>
+
+    <div class="card" onclick="location.href='detail.html?title=Movie%20Five&desc=Adventure%20movie&poster=movie5.jpg&video=https://t.me/c/3668811090/8'">
+      <img src="movie5.jpg">
+    </div>
+
+  </div>
+</section>
+
+<!-- MY COLLECTION -->
+<section class="section">
+  <h3>My Collection</h3>
+  <div class="row">
+
+    <div class="card" onclick="location.href='detail.html?title=Movie%20Six&desc=Family%20movie&poster=movie6.jpg&video=https://t.me/c/3668811090/9'">
+      <img src="movie6.jpg">
+    </div>
+
+    <div class="card" onclick="location.href='detail.html?title=Movie%20Seven&desc=Comedy%20movie&poster=movie7.jpg&video=https://t.me/c/3668811090/10'">
+      <img src="movie7.jpg">
+    </div>
+
+    <div class="card" onclick="location.href='detail.html?title=Movie%20Eight&desc=Suspense%20movie&poster=movie8.jpg&video=https://t.me/c/3668811090/11'">
+      <img src="movie8.jpg">
+    </div>
+
+    <div class="card" onclick="location.href='detail.html?title=Movie%20Nine&desc=Horror%20movie&poster=movie9.jpg&video=https://t.me/c/3668811090/12'">
+      <img src="movie9.jpg">
+    </div>
+
+    <div class="card" onclick="location.href='detail.html?title=Movie%20Ten&desc=Classic%20movie&poster=movie10.jpg&video=https://t.me/c/3668811090/4'">
+      <img src="movie10.jpg">
+    </div>
+
+  </div>
+</section>
+
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js");
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MyFlix – Details</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1><span>MyFlix</span> by Ashu</h1>
+</header>
+
+<section class="detail-hero">
+  <img id="poster" class="detail-poster">
+
+  <div class="detail-content">
+    <button class="back-btn" onclick="history.back()">← Back</button>
+
+    <h2 id="title"></h2>
+    <p id="desc"></p>
+
+    <button class="btn play" id="playBtn">▶ Play</button>
+  </div>
+</section>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+
+const title  = params.get("title");
+const desc   = params.get("desc");
+const poster = params.get("poster");
+const video  = params.get("video");
+
+document.getElementById("title").innerText = title;
+document.getElementById("desc").innerText = desc;
+document.getElementById("poster").src = poster;
+
+document.getElementById("playBtn").onclick = () => {
+  location.href = `player.html?title=${title}&video=${video}`;
+};
+</script>
+
+</body>
+</html>
